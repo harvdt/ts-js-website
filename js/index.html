@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<title>Kalkulator JS</title>
+		<style>
+			body {
+				font-family: Arial, sans-serif;
+				margin: 40px;
+			}
+			.calc {
+				width: 220px;
+			}
+			input {
+				width: 100%;
+				padding: 8px;
+				margin-bottom: 10px;
+				font-size: 16px;
+			}
+			button {
+				width: 48%;
+				padding: 10px;
+				margin: 2px 1%;
+				font-size: 16px;
+			}
+		</style>
+	</head>
+	<body>
+		<h1>Kalkulator JS</h1>
+		<div class="calc">
+			<input id="num1" placeholder="Angka pertama" />
+			<input id="num2" placeholder="Angka kedua" />
+			<div>
+				<button onclick="handleAdd()">Tambah (+)</button>
+				<button onclick="handleSubtract()">Kurang (-)</button>
+				<button onclick="handleMultiply()">Kali (×)</button>
+				<button onclick="handleDivide()">Bagi (÷)</button>
+			</div>
+			<h2>Hasil: <span id="result">0</span></h2>
+		</div>
+
+		<script src="script.js"></script>
+	</body>
+</html>
